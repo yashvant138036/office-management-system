@@ -145,7 +145,6 @@ $noticesStmt = $pdo->query("
 $recentNotices = $noticesStmt->fetchAll();
 ?>
 
-<link rel="stylesheet" href="./assets/css/style.css">
 
 <!-- Clock-in/Clock-out banner -->
 <div class="clock-widget">
